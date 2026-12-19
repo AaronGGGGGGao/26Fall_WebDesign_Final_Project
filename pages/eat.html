@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Try a sample $20 NYC meal budget with coffee, a pizza slice, a bagel and a cookie.">
+    <title>A $20 Meal | Twenty Dollars in NYC</title>
+    <link rel="stylesheet" href="../styles/styles.css">
+    
+    <script src="../scripts/script.js" defer></script>
+</head>
+<body>
+    <!-- headers -->
+    <header class="site-header" id="top">
+        <div class="container header-inner">
+            <a class="wordmark" href="../index.html">
+                <span class="wordmark-bill" aria-hidden="true">$20</span>
+                <span>Twenty Dollars <small>in New York City</small></span>
+            </a>
+            <nav aria-label="Primary">
+                <ul class="nav-links">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="eat.html" aria-current="page">Eat</a></li>
+                    <li><a href="explore.html">Explore</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- main part -->
+    <main id="main">
+        
+        <section class="hero hero-eat" aria-labelledby="eat-title">
+            <div class="awning" aria-hidden="true"></div>
+            <div class="container hero-inner">
+                <div class="hero-copy">
+                    <p class="eyebrow">The food challenge</p>
+                    <h1 id="eat-title">A $20 meal</h1>
+                    <p>Four bites and one bill. Follow the order, then decide what stays on your receipt.</p>
+                    <div class="hero-actions">
+                        <a class="pill pill-dark" href="#menu">Build my meal <span aria-hidden="true">↓</span></a>
+                        <a class="pill hero-jump" href="#receipt">Receipt <span aria-hidden="true">↓</span></a>
+                    </div>
+                </div>
+                <div class="hero-media">
+                   
+                    <video class="media-frame" controls playsinline preload="metadata"
+                        width="1280" height="720" aria-label="Twenty-dollar food run, 25 seconds">
+                        <source src="../assets/media/food-run.mp4" type="video/mp4">
+                        <track kind="captions" src="../assets/media/food-run.vtt" srclang="en" label="English" default>
+                        <a href="../assets/media/food-run.mp4">Download the food run video</a>
+                    </video>
+                    <details class="transcript">
+                        <summary>View video transcript</summary>
+                        <h2>Dialogue and sounds</h2>
+                        <ul class="transcript-lines">
+                            <li><b>0:00.25</b> [Jazz and a taxi horn] Customer: Can I get all four for twenty?</li>
+                            <li><b>0:03.08</b> [Steam hisses] Clerk: Let’s see. Coffee’s five bucks.</li>
+                            <li><b>0:06.82</b> [Receipt prints] Clerk: Five for the slice. That’s ten.</li>
+                            <li><b>0:10.53</b> [Chime] Customer: And the bagel?</li>
+                            <li><b>0:11.92</b> Clerk: Six. You’re at sixteen.</li>
+                            <li><b>0:14.36</b> Customer: How about a cookie?</li>
+                            <li><b>0:16.12</b> Clerk: Five more.</li>
+                            <li><b>0:17.58</b> [Descending notes] Clerk: That makes twenty-one.</li>
+                            <li><b>0:20.06</b> [Paper tears] Customer: Oh! Skip the cookie, please.</li>
+                            <li><b>0:22.55</b> [Chime] Clerk: Sixteen it is. Four left!</li>
+                        </ul>
+                        <h2>Visual description</h2>
+                        <ul class="transcript-lines">
+                            <li><b>0:00–0:03</b> A yellow cab crosses the skyline. Can I afford all four items with $20?</li>
+                            <li><b>0:03–0:06.75</b> A cup clinks and steam rises. Coffee costs $5, leaving $15.</li>
+                            <li><b>0:06.75–0:10.50</b> A receipt prints as a slice of pizza appears. Another $5 brings the total to $10, with $10 left.</li>
+                            <li><b>0:10.50–0:14.25</b> A card reader chimes. A bagel with cream cheese adds $6. The total is $16, with $4 left.</li>
+                            <li><b>0:14.25–0:17.50</b> A chocolate chip cookie appears. Should I add it for $5?</li>
+                            <li><b>0:17.50–0:20</b> Two descending notes sound. All four items cost $21, which is $1 over budget.</li>
+                            <li><b>0:20–0:25</b> Paper tears. Skip the cookie and keep the coffee, slice and bagel. A chime confirms the final receipt of $16, leaving $4. Your turn to pick a meal.</li>
+                        </ul>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <section class="container section-space" id="menu" aria-labelledby="menu-title">
+            <p class="eyebrow">Pick your order</p>
+            <h2 class="section-title" id="menu-title">Build your meal</h2>
+           
+            <!-- count items -->
+            <div class="planner-links">
+                <span id="meal-count">0 selected</span>
+            </div>
+
+            <form class="planner-grid" id="meal-form">
+                <fieldset class="choice-set food-grid">
+                    <legend class="visually-hidden">Meal items</legend>
+
+                    <div class="food-choice">
+                        <img class="choice-photo"
+                            src="../assets/images/coffee-1x.jpg"
+                            srcset="../assets/images/coffee-1x.jpg 1x, ../assets/images/coffee-2x.jpg 2x"
+                            width="480" height="320" alt="A white takeaway cup with a black lid on a beige counter." loading="lazy">
+                        <label class="food-label" for="coffee">
+                            <input type="checkbox" name="meal" id="coffee" value="coffee" data-price="5">
+                            <span class="food-name">Coffee</span>
+                            <strong>$5</strong>
+                        </label>
+                        <p>A hot cup to take on the walk</p>
+                    </div>
+
+                    <div class="food-choice">
+                        <img class="choice-photo"
+                            src="../assets/images/pizza-slice-1x.jpg"
+                            srcset="../assets/images/pizza-slice-1x.jpg 1x, ../assets/images/pizza-slice-2x.jpg 2x"
+                            width="480" height="320" alt="A slice of pizza with mozzarella and basil on a white paper plate." loading="lazy">
+                        <label class="food-label" for="pizza-slice">
+                            <input type="checkbox" name="meal" id="pizza-slice" value="pizza-slice" data-price="5">
+                            <span class="food-name">Pizza slice</span>
+                            <strong>$5</strong>
+                        </label>
+                        <p>Get an easy lunch to go</p>
+                    </div>
+
+                    <div class="food-choice">
+                        <img class="choice-photo"
+                            src="../assets/images/bagel-1x.jpg"
+                            srcset="../assets/images/bagel-1x.jpg 1x, ../assets/images/bagel-2x.jpg 2x"
+                            width="480" height="320" alt="An open bagel spread with herbed cream cheese." loading="lazy">
+                        <label class="food-label" for="bagel">
+                            <input type="checkbox" name="meal" id="bagel" value="bagel" data-price="6">
+                            <span class="food-name">Bagel with cream cheese</span>
+                            <strong>$6</strong>
+                        </label>
+                        <p>Get a bagel with a thick layer of cheese</p>
+                    </div>
+
+                    <div class="food-choice">
+                        <img class="choice-photo"
+                            src="../assets/images/cookie-1x.jpg"
+                            srcset="../assets/images/cookie-1x.jpg 1x, ../assets/images/cookie-2x.jpg 2x"
+                            width="480" height="320" alt="Chocolate chip cookies cooling on a wire rack." loading="lazy">
+                        <label class="food-label" for="cookie">
+                            <input type="checkbox" name="meal" id="cookie" value="cookie" data-price="5">
+                            <span class="food-name">Chocolate chip cookie</span>
+                            <strong>$5</strong>
+                        </label>
+                        <p>Save something sweet for the walk</p>
+                    </div>
+                </fieldset>
+
+                <aside id="receipt" aria-labelledby="receipt-title">
+                    <div class="receipt">
+                        <h3 class="receipt-title" id="receipt-title">Your receipt</h3>
+                        <div class="receipt-summary" role="status">
+                            <p class="receipt-empty" id="receipt-empty">No items selected.</p>
+                            <!-- to display items selected later  -->
+                            <ul class="receipt-items" id="receipt-items" aria-label="Selected meal items" hidden></ul>
+
+                            <p class="receipt-row receipt-total"><span id="receipt-count">0 items</span><strong id="meal-total">$0.00</strong></p>
+
+                            <p class="receipt-row receipt-balance">
+                                <span id="meal-balance-label">Budget left</span>
+                                <strong id="meal-balance">$20.00</strong>
+                            </p>
+
+                            <p class="receipt-empty" id="meal-warning" hidden></p>
+
+                        </div>
+                        <div class="receipt-actions">
+                            <button class="pill pill-outline" id="reset-meal" type="button">Reset meal</button>
+                        </div>
+                    </div>
+                    
+                    
+                </aside>
+            </form>
+
+            <p class="next-guide"><a href="explore.html">Plan an afternoon <span aria-hidden="true">→</span></a></p>
+        </section>
+    </main>
+
+   <!-- footer -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <small>© Aaron Gao</small>
+            <a class="back-to-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Two sample New York City budgets for students. Put together a meal or plan an afternoon in Lower Manhattan with $20.">
+    <title>Twenty Dollars in NYC | Home</title>
+
+    <link rel="stylesheet" href="./styles/styles.css">
+    <script src="./scripts/script.js" defer></script>
+
+</head>
+<body>
+    <!-- headers -->
+    <header class="site-header" id="top">
+        <div class="container header-inner">
+            <a class="wordmark" href="index.html">
+                <span class="wordmark-bill" aria-hidden="true">$20</span>
+                <span>Twenty Dollars <small>in New York City</small></span>
+            </a>
+
+            <nav aria-label="Primary">
+                <ul class="nav-links">
+                    <li><a href="index.html" aria-current="page">Home</a></li>
+                    <li><a href="pages/eat.html">Eat</a></li>
+                    <li><a href="pages/explore.html">Explore</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- main part -->
+    <main id="main">
+        
+        <section class="hero hero-home" aria-labelledby="home-title">
+            <div class="container hero-inner">
+                <div class="hero-copy">
+                    <h1 id="home-title">Twenty dollars<br>in NYC</h1>
+                    <p>One bill, two ways to spend it. Pick a meal or plan a New York afternoon.</p>
+                    <!-- jump link  -->
+                    <a class="pill pill-dark" href="#guides">See the guides <span aria-hidden="true">↓</span></a>
+                </div>
+
+                <figure class="hero-media">
+                    <img class="media-frame hero-photo"
+                        src="assets/images/nyc-taxi-1x.jpg"
+                        srcset="assets/images/nyc-taxi-1x.jpg 1x, assets/images/nyc-taxi-2x.jpg 2x"
+                        width="640" height="400"
+                        alt="A yellow NYC taxi passing a crowd at a crosswalk.">
+                </figure>
+
+            </div>
+        </section>
+
+        <!-- video part -->
+        <div class="container section-space listening-grid">
+            <section aria-labelledby="spending-title">
+                <p class="eyebrow">Listen</p>
+                <h2 id="spending-title">The sound of spending</h2>
+                <p>A coffee order, a card tap and a receipt.</p>
+                
+                <audio controls preload="metadata" aria-label="The sound of spending, 15 seconds">
+                    <source src="assets/media/the-sound-of-spending.mp3" type="audio/mpeg">
+                    <a href="assets/media/the-sound-of-spending.mp3">Download The sound of spending</a>
+                </audio>
+
+                <details class="transcript">
+                    <summary>Read the transcript</summary>
+                    <ul class="transcript-lines">
+                        <li><b>0:00.60</b> [Street traffic and a horn] Customer: Hey, can I get a coffee to go?</li>
+                        <li><b>0:03.28</b> [Coffee steams] Barista: Sure! Milk or sugar?</li>
+                        <li><b>0:05.20</b> [Card reader chimes] Customer: Just black, thanks.</li>
+                        <li><b>0:07.40</b> [Receipt prints] Barista: And there’s your receipt.</li>
+                        <li><b>0:09.80</b> [Paper rustles] Customer: Wow. I started with twenty.</li>
+                        <li><b>0:12.10</b> [Footsteps and music] Customer: Fifteen bucks left already!</li>
+                    </ul>
+                </details>
+            </section>
+
+            <!-- quiz interaction  -->
+            <section class="quiz" aria-labelledby="quiz-title">
+                <p class="eyebrow">Guess</p>
+                <h2 id="quiz-title">What did my coffee cost?</h2>
+                <p style="font-weight: bold;">I started with $20 and had $15 left. Pick the price of my coffee.</p>
+                <div class="quiz-choices" role="group" aria-label="Coffee price choices">
+                    <button class="pill pill-outline" type="button" aria-pressed="false" data-answer="3">$3</button>
+                    <button class="pill pill-outline" type="button" aria-pressed="false" data-answer="5">$5</button>
+                    <button class="pill pill-outline" type="button" aria-pressed="false" data-answer="8">$8</button>
+                </div>
+                <p id="quiz-feedback" class="quiz-feedback" role="status">You can try as many times as you like.</p>
+            </section>
+        </div>
+
+
+        <!-- main guide part -->
+        <section class="guides" id="guides" aria-labelledby="guides-title">
+            <div class="container section-space">
+                <h2 id="guides-title" class="section-title">Choose your guide</h2>
+                <p>Each guide starts with its own $20.</p>
+
+                <div class="guide-grid">
+                    <a class="guide-link" href="pages/eat.html">
+                        <img class="guide-photo"
+                            src="assets/images/pizza-shop-1x.jpg"
+                            srcset="assets/images/pizza-shop-1x.jpg 1x, assets/images/pizza-shop-2x.jpg 2x"
+                            width="560" height="320" alt="" loading="lazy">
+                        <h3>Build a $20 meal <span aria-hidden="true">↗</span></h3>           
+                    </a>
+
+                    <a class="guide-link" href="pages/explore.html">
+                        <img class="guide-photo"
+                            src="assets/images/manhattan-skyline-1x.jpg"
+                            srcset="assets/images/manhattan-skyline-1x.jpg 1x, assets/images/manhattan-skyline-2x.jpg 2x"
+                            width="560" height="320" alt="" loading="lazy">
+                        <h3>Plan an afternoon <span aria-hidden="true">↗</span></h3>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        
+    </main>
+
+    <!-- footer -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <small>© Aaron Gao</small>
+            <a class="back-to-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+        </div>
+    </footer>
+</body>
+</html>
