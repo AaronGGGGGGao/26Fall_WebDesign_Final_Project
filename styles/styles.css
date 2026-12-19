@@ -1,11 +1,12 @@
 @font-face {
     font-family: "Inter";
     src: url("../assets/fonts/InterVariable.woff2") format("woff2");
-    font-style: normal;
     font-weight: 100 900;
     font-display: swap;
 }
 
+/* some colors to be used later */
+/* def as variables */
 :root {
     --green: #103b33;
     --green-muted: #285c51;
@@ -131,7 +132,7 @@ a:active {
     display: grid;
 }
 
-.hero-inner, .listening-grid, .guide-grid, .soundwalk-inner {
+.hero-inner, .listening-grid, .guide-grid {
     gap: 2rem;
 }
 
@@ -313,7 +314,7 @@ a:active {
     text-align: center;
 }
 
-.pill:hover:not(:disabled), .pill:active:not(:disabled) {
+.pill:hover, .pill:active {
     text-decoration: underline;
 }
 
@@ -322,7 +323,7 @@ a:active {
     background: var(--paper);
 }
 
-.pill-dark:link, .pill-dark:visited, .pill-outline[aria-pressed="true"] {
+a.pill-dark {
     background: var(--green);
     color: var(--paper);
 }
@@ -505,7 +506,7 @@ a:active {
 }
 
 input[type="checkbox"] {
-    flex: 0 0 auto;
+    flex-shrink: 0;
     width: 1.2rem;
     height: 1.2rem;
     margin: 0;
@@ -615,14 +616,6 @@ input[type="checkbox"] {
     background: var(--cream);
 }
 
-.planner-note {
-    font-size: 0.875rem;
-}
-
-.receipt + .planner-note {
-    margin-top: 1.25rem;
-}
-
 .next-guide {
     margin-top: 2.5rem;
     border-top: 1px dashed var(--green-muted);
@@ -661,13 +654,10 @@ input[type="checkbox"] {
     font-weight: 750;
 }
 
-.back-to-top {
+a.back-to-top {
     gap: 0.25rem;
-    font-weight: 800;
-}
-
-.back-to-top:link, .back-to-top:visited {
     color: var(--taxi);
+    font-weight: 800;
 }
 
 .back-to-top:focus-visible {
