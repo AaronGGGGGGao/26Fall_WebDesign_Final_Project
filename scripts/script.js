@@ -99,10 +99,11 @@ function setupMeal(){
         }
 
         //hide according to # of items
-        if (count === 0){
+        if (count === 0) {
+            receiptItems.hidden = true;
+            receiptEmpty.hidden = false;
+        } else {
             receiptItems.hidden = false;
-        }
-        if (count > 0){
             receiptEmpty.hidden = true;
         }
 
@@ -120,6 +121,7 @@ function setupMeal(){
             balanceLabel.textContent = "Budget left";
             mealBalance.textContent = addDollar(remaining);
             mealWarning.hidden = true;
+            mealForm.querySelector(".receipt-balance").style.backgroundColor = "";
         }
     }
 
@@ -212,9 +214,11 @@ function setupExplore(){
         }
 
         //update views
-        if (count === 0){
+        if (count === 0) {
             itineraryItems.hidden = true;
-        } else{
+            itineraryEmpty.hidden = false;
+        } else {
+            itineraryItems.hidden = false;
             itineraryEmpty.hidden = true;
         }
 
